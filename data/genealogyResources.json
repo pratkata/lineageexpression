@@ -1,0 +1,974 @@
+[
+  {
+    "name": "FamilySearch",
+    "url": "https://www.familysearch.org",
+    "region": "United States",
+    "level": "national",
+    "category": "general",
+    "access_type": "free_account",
+    "notes": "Federal/state censuses (1790–1950), vital indexes, SSDI, military, naturalization, land/probate microfilms, Research Wiki."
+  },
+  {
+    "name": "National Archives / NARA",
+    "url": "https://www.archives.gov/research/genealogy",
+    "region": "United States",
+    "level": "national",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Catalog, AAD, 1950 Census, military/passenger finding aids. (Free on-site Ancestry/Fold3 at NARA facilities)."
+  },
+  {
+    "name": "Chronicling America (LOC)",
+    "url": "https://chroniclingamerica.loc.gov",
+    "region": "United States",
+    "level": "national",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Historical U.S. newspapers (1756–1963) + U.S. newspaper directory."
+  },
+  {
+    "name": "BLM General Land Office",
+    "url": "https://glorecords.blm.gov",
+    "region": "United States",
+    "level": "national",
+    "category": "land_maps",
+    "access_type": "open",
+    "notes": "Federal land patents, homesteads, bounty-land warrants, survey plats (30 Public Land States)."
+  },
+  {
+    "name": "U.S. Census Bureau",
+    "url": "https://www.census.gov",
+    "region": "United States",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "Historical census forms and column explanations."
+  },
+  {
+    "name": "Find A Grave",
+    "url": "https://www.findagrave.com",
+    "region": "United States",
+    "level": "national",
+    "category": "cemetery",
+    "access_type": "open",
+    "notes": "170M+ burial/memorial entries and headstone photos."
+  },
+  {
+    "name": "BillionGraves",
+    "url": "https://billiongraves.com",
+    "region": "United States",
+    "level": "national",
+    "category": "cemetery",
+    "access_type": "freemium_index",
+    "notes": "GPS-tagged headstone photos and transcriptions."
+  },
+  {
+    "name": "Stephen P. Morse One-Step",
+    "url": "https://stevemorse.org",
+    "region": "United States",
+    "level": "national",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "Search front-ends for Ellis Island/Castle Garden, census EDs, naturalizations."
+  },
+  {
+    "name": "Cyndi’s List",
+    "url": "https://www.cyndislist.com",
+    "region": "United States",
+    "level": "national",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "Categorized genealogy link directory across regions and record types."
+  },
+  {
+    "name": "Access Genealogy",
+    "url": "https://accessgenealogy.com",
+    "region": "United States",
+    "level": "national",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "Free genealogy directory, cemetery indexes, and state resource links."
+  },
+  {
+    "name": "USGenWeb Project",
+    "url": "https://www.usgenweb.org",
+    "region": "United States",
+    "level": "regional_local",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "Volunteer state/county sites (histories, cemeteries, tax lists)."
+  },
+  {
+    "name": "Digital Public Library of America",
+    "url": "https://dp.la",
+    "region": "United States",
+    "level": "national",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "Aggregator of state/university/local archives."
+  },
+  {
+    "name": "Illinois State Archives",
+    "url": "https://www.ilsos.gov/departments/archives/databases.html",
+    "region": "United States",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Databases for pre 1900 marriages, pre 1916 and 1916 to 1950 deaths, land sales, and Civil War service."
+  },
+  {
+    "name": "Illinois Digital Archives",
+    "url": "https://www.idaillinois.org",
+    "region": "United States",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Digitized photographs, local histories, newspapers, and archival collections across Illinois."
+  },
+  {
+    "name": "Newberry Library",
+    "url": "https://www.newberry.org",
+    "region": "United States",
+    "level": "regional_local",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Major Midwest genealogy and local history research collections and online guides."
+  },
+  {
+    "name": "New York State Archives",
+    "url": "https://www.archives.nysed.gov",
+    "region": "United States",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Digital collections, vital indexes, military, land, and state agency finding aids."
+  },
+  {
+    "name": "NYS Historic Newspapers",
+    "url": "https://nyshistoricnewspapers.org",
+    "region": "United States",
+    "level": "state_provincial",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Free searchable historical New York State newspapers by county and title."
+  },
+  {
+    "name": "Digital Maine",
+    "url": "https://digitalmaine.com",
+    "region": "United States",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Statewide portal for digitized Maine town reports, newspapers, and local archives."
+  },
+  {
+    "name": "Missouri Digital Heritage",
+    "url": "https://www.sos.mo.gov/mdh",
+    "region": "United States",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Death certificates (1910 to 1970s), soldiers records, county archives, and photographs."
+  },
+  {
+    "name": "Library and Archives Canada / LAC",
+    "url": "https://library-archives.canada.ca/eng/collection/research-help/genealogy-family-history",
+    "region": "Canada",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "Censuses (1825–1931), WWI personnel files, passenger/border lists, Home Children, Western Land Grants, divorce indexes."
+  },
+  {
+    "name": "Canadiana",
+    "url": "https://www.canadiana.ca",
+    "region": "Canada",
+    "level": "national",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Digitized books, directories, newspapers, and LAC archival microfilms."
+  },
+  {
+    "name": "Héritage",
+    "url": "https://heritage.canadiana.ca",
+    "region": "Canada",
+    "level": "national",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Digitized books, directories, newspapers, and LAC archival microfilms."
+  },
+  {
+    "name": "Automated Genealogy",
+    "url": "http://automatedgenealogy.com",
+    "region": "Canada",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "Volunteer census transcriptions (1851/52, 1901, 1906 Prairie, 1911)."
+  },
+  {
+    "name": "ARCHIVESCANADA",
+    "url": "https://archivescanada.ca",
+    "region": "Canada",
+    "level": "national",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "national catalog and provincial links."
+  },
+  {
+    "name": "CanadaGenWeb",
+    "url": "https://canadagenweb.org",
+    "region": "Canada",
+    "level": "national",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "national catalog and provincial links."
+  },
+  {
+    "name": "Archives of Ontario",
+    "url": "https://www.archives.gov.on.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Ontario vital registration guides, land records, wills, and digitized collections."
+  },
+  {
+    "name": "Ontario Ancestors / TONI",
+    "url": "https://ogs.on.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "The Ontario Name Index (TONI) and Ontario Genealogical Society branch guides."
+  },
+  {
+    "name": "OurOntario",
+    "url": "https://www.ourontario.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Searchable Ontario community newspapers, photographs, and local history collections."
+  },
+  {
+    "name": "Canadian County Atlas Digital Project",
+    "url": "https://digital.library.mcgill.ca/countyatlas",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "land_maps",
+    "access_type": "open",
+    "notes": "1870s to 1880s historical county maps and property owner directories for Ontario and Quebec."
+  },
+  {
+    "name": "BAnQ",
+    "url": "https://www.banq.qc.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Bibliotheque et Archives nationales du Quebec: digitized parish registers, notarial records, and newspapers."
+  },
+  {
+    "name": "Québec Family History Society",
+    "url": "https://www.qfhs.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "Quebec English and French genealogical indexes, cemetery guides, and research aids."
+  },
+  {
+    "name": "SGCF",
+    "url": "https://sgcf.com",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "Societe genealogique canadienne francaise: Quebec parish and family history resources."
+  },
+  {
+    "name": "Nova Scotia Archives",
+    "url": "https://archives.novascotia.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "Free online vital statistics images (births, marriages, deaths) and historical collections."
+  },
+  {
+    "name": "GANS",
+    "url": "https://novascotiaancestors.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "Genealogical Association of Nova Scotia directories, indexes, and research guides."
+  },
+  {
+    "name": "PANB",
+    "url": "https://archives.gnb.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "Provincial Archives of New Brunswick: RS141 vitals, Daniel F. Johnson newspaper vitals, and Irish famine migration."
+  },
+  {
+    "name": "NBGS",
+    "url": "https://nbgs.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "New Brunswick Genealogical Society indexes and branch cemetery/county resources."
+  },
+  {
+    "name": "Memory PEI",
+    "url": "https://www.gov.pe.ca/archives",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Public Archives and Records Office of Prince Edward Island digital holdings and baptisms."
+  },
+  {
+    "name": "PEIGS",
+    "url": "https://www.peigs.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "Prince Edward Island Genealogical Society parish, census, and cemetery indexes."
+  },
+  {
+    "name": "The Rooms",
+    "url": "https://www.therooms.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Newfoundland and Labrador provincial archives, vital records, and maritime collections."
+  },
+  {
+    "name": "FHSNL",
+    "url": "https://fhsnl.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "Family History Society of Newfoundland and Labrador parish and family research aids."
+  },
+  {
+    "name": "Newfoundland Grand Banks",
+    "url": "https://ngb.chebucto.org",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Volunteer transcribed Newfoundland census, parish, directory, and ship records."
+  },
+  {
+    "name": "BC Archives",
+    "url": "https://royalbcmuseum.bc.ca/bc-archives",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "British Columbia Archives digitized vital registrations, wills, and historical images."
+  },
+  {
+    "name": "BCGS",
+    "url": "https://www.bcgs.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "British Columbia Genealogical Society cemetery and local index collections."
+  },
+  {
+    "name": "Peel’s Prairie Provinces",
+    "url": "https://peel.library.ualberta.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Digitized books, Henderson directories, maps, and newspapers for Western Canada."
+  },
+  {
+    "name": "Archives of Manitoba / HBC Archives",
+    "url": "https://www.gov.mb.ca/chc/archives",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Manitoba vital/land records and Hudson's Bay Company servant contracts and post journals."
+  },
+  {
+    "name": "Provincial Archives of Saskatchewan",
+    "url": "https://www.saskarchives.com",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Saskatchewan homestead records, newspapers, and archival finding aids."
+  },
+  {
+    "name": "Provincial Archives of Alberta",
+    "url": "https://provincialarchives.alberta.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Alberta homestead, vital index guides, and archival collections."
+  },
+  {
+    "name": "Alberta Genealogical Society",
+    "url": "https://www.abgenealogy.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "freemium_index",
+    "notes": "Alberta homestead index, cemetery transcriptions, and genealogical indexes."
+  },
+  {
+    "name": "Yukon Archives",
+    "url": "https://yukon.ca/en/yukon-archives",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Yukon historical photographs, government records, and Klondike Gold Rush indexes."
+  },
+  {
+    "name": "NWT Archives",
+    "url": "https://www.nwtarchives.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Northwest Territories archival photographs, fur trade, and northern community records."
+  },
+  {
+    "name": "Nunavut Archives",
+    "url": "https://www.gov.nu.ca",
+    "region": "Canada",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Nunavut government and northern historical archival collections."
+  },
+  {
+    "name": "Abhilekh Patal / NAI",
+    "url": "https://www.abhilekh-patal.in",
+    "region": "India",
+    "level": "national",
+    "category": "general",
+    "access_type": "free_account",
+    "notes": "~100M metadata records, ~2M digitized files."
+  },
+  {
+    "name": "FIBIS",
+    "url": "https://search.fibis.org",
+    "region": "India",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "2M+ entries (1600–1947: EIC/British Raj vitals, military, directories, newspapers) + Fibiwiki."
+  },
+  {
+    "name": "FamilySearch India",
+    "url": "https://www.familysearch.org",
+    "region": "India",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "free_account",
+    "notes": "Births/Baptisms (1786–1947), Marriages (1792–1948), Deaths/Burials (1719–1948), Presidency parish transcripts (Bengal, Bombay, Madras), Haridwar Hindu pilgrimage bahi registers, Maithil Brahmin records."
+  },
+  {
+    "name": "British Library / Endangered Archives",
+    "url": "https://eap.bl.uk",
+    "region": "India",
+    "level": "national",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Digitized local manuscripts, temple/family archives, regional newspapers."
+  },
+  {
+    "name": "Digital Library of India",
+    "url": "https://archive.org/details/digitallibraryindia",
+    "region": "India",
+    "level": "national",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "District gazetteers and regional histories."
+  },
+  {
+    "name": "Directorate of Archives Goa",
+    "url": "https://daa.goa.gov.in",
+    "region": "India",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Goa civil/parish historical records, notarial deeds, and colonial registers."
+  },
+  {
+    "name": "IrishGenealogy.ie",
+    "url": "https://www.irishgenealogy.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "Civil registration indexes & images (Births 1864–1925, Marriages 1845–1950, Deaths 1864–1975; rolling privacy windows) + select church records."
+  },
+  {
+    "name": "National Archives of Ireland",
+    "url": "https://www.genealogy.nationalarchives.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "1901 & 1911 Censuses (plus 1926 Census rollout starting April 2026), Tithe Applotment Books (1823–1837), Soldiers' Wills, Will Calendars (1858–1922), Valuation House/Field Books."
+  },
+  {
+    "name": "NLI Catholic Parish Registers",
+    "url": "https://registers.nli.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "1,000+ digitized Catholic parish registers (browseable; cross-reference indexes on FamilySearch)."
+  },
+  {
+    "name": "Ask About Ireland",
+    "url": "https://www.askaboutireland.ie/griffith-valuation",
+    "region": "Ireland",
+    "level": "national",
+    "category": "land_maps",
+    "access_type": "open",
+    "notes": "Griffith’s Valuation (1847–1864) + OS maps."
+  },
+  {
+    "name": "Townlands.ie",
+    "url": "https://www.townlands.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "land_maps",
+    "access_type": "open",
+    "notes": "geographic/townland references."
+  },
+  {
+    "name": "Logainm.ie",
+    "url": "https://www.logainm.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "land_maps",
+    "access_type": "open",
+    "notes": "geographic/townland references."
+  },
+  {
+    "name": "Virtual Record Treasury of Ireland",
+    "url": "https://virtualtreasury.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "general",
+    "access_type": "open",
+    "notes": "reconstructed archives & historical texts."
+  },
+  {
+    "name": "CELT",
+    "url": "https://celt.ucc.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "reconstructed archives & historical texts."
+  },
+  {
+    "name": "PRONI",
+    "url": "https://www.nidirect.gov.uk/proni",
+    "region": "Ireland",
+    "level": "regional_local",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Northern Ireland Will Calendars (1858–1965), Ulster Covenant (1912), Valuation Revision Books (1864–1933)."
+  },
+  {
+    "name": "Irish Graveyards",
+    "url": "https://www.irishgraveyards.ie",
+    "region": "Ireland",
+    "level": "regional_local",
+    "category": "cemetery",
+    "access_type": "open",
+    "notes": "Searchable headstone transcriptions and graveyard surveys across Ireland."
+  },
+  {
+    "name": "Historic Graves",
+    "url": "https://historicgraves.com",
+    "region": "Ireland",
+    "level": "regional_local",
+    "category": "cemetery",
+    "access_type": "open",
+    "notes": "Community sourced GPS tagged headstone surveys and photographs across Ireland."
+  },
+  {
+    "name": "Clare County Library",
+    "url": "https://www.clarelibrary.ie",
+    "region": "Ireland",
+    "level": "regional_local",
+    "category": "general",
+    "access_type": "open",
+    "notes": "County Clare Griffith's Valuation, census transcriptions, newspapers, and local histories."
+  },
+  {
+    "name": "RootsIreland",
+    "url": "https://www.rootsireland.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "freemium_index",
+    "notes": "(free index search; paid subscription to view full transcripts)."
+  },
+  {
+    "name": "ScotlandsPeople",
+    "url": "https://www.scotlandspeople.gov.uk",
+    "region": "Scotland",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "freemium_index",
+    "notes": "Free account & index search across Statutory Registers (1855+), Old Parish Registers (1553–1854), Catholic Registers, Censuses (1841–1921), Wills (1513–1925), Valuation Rolls; pay-per-view credits for images."
+  },
+  {
+    "name": "National Records of Scotland",
+    "url": "https://www.nrscotland.gov.uk",
+    "region": "Scotland",
+    "level": "national",
+    "category": "general",
+    "access_type": "open",
+    "notes": "Official catalog, NRAS surveys, and archival guides for Scottish records."
+  },
+  {
+    "name": "National Library of Scotland",
+    "url": "https://maps.nls.uk",
+    "region": "Scotland",
+    "level": "national",
+    "category": "land_maps",
+    "access_type": "open",
+    "notes": "Geo-referenced historic OS maps, Scottish Post Office Directories (1773–1911), and Scottish Family Histories."
+  },
+  {
+    "name": "National Library of Scotland: Digital collections",
+    "url": "https://digital.nls.uk",
+    "region": "Scotland",
+    "level": "national",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Geo-referenced historic OS maps, Scottish Post Office Directories (1773–1911), and Scottish Family Histories."
+  },
+  {
+    "name": "Statistical Accounts of Scotland",
+    "url": "https://stataccscot.edina.ac.uk",
+    "region": "Scotland",
+    "level": "national",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "1790s & 1830s–40s parish reports."
+  },
+  {
+    "name": "Proceedings of the Society of Antiquaries of Scotland",
+    "url": "https://journals.socantscot.org",
+    "region": "Scotland",
+    "level": "national",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "scholarly journal (1851–present)."
+  },
+  {
+    "name": "ScotlandsFamily",
+    "url": "https://www.scotlandsfamily.com",
+    "region": "Scotland",
+    "level": "national",
+    "category": "land_maps",
+    "access_type": "open",
+    "notes": "parish maps & gazetteers."
+  },
+  {
+    "name": "Scottish Council on Archives Directory",
+    "url": "https://www.scottisharchives.org.uk",
+    "region": "Scotland",
+    "level": "regional_local",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "Directory of Scottish local, university, and specialist archive repositories."
+  },
+  {
+    "name": "SAFHS",
+    "url": "https://www.safhs.org.uk",
+    "region": "Scotland",
+    "level": "regional_local",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "Scottish Association of Family History Societies directory and regional guides."
+  },
+  {
+    "name": "NARA Native American Records",
+    "url": "https://www.archives.gov/research/native-americans",
+    "region": "Native American (U.S.)",
+    "level": "national",
+    "category": "general",
+    "access_type": "open",
+    "notes": "RG 75 (BIA) guides, treaties, allotments, rolls, schools, scouts."
+  },
+  {
+    "name": "FamilySearch",
+    "url": "https://www.familysearch.org",
+    "region": "Native American (U.S.)",
+    "level": "national",
+    "category": "vital_census",
+    "access_type": "free_account",
+    "notes": "Indian Census Rolls (1885–1940, NARA M595), Five Civilized Tribes allotment/enrollment indexes, Guion Miller/Dawes indexes."
+  },
+  {
+    "name": "BIA Trace Ancestry",
+    "url": "https://www.bia.gov/guide/tracing-american-indian-and-alaska-native-ancestry",
+    "region": "Native American (U.S.)",
+    "level": "national",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "federal guides and tribal directories."
+  },
+  {
+    "name": "AAIA",
+    "url": "https://www.indian-affairs.org",
+    "region": "Native American (U.S.)",
+    "level": "national",
+    "category": "directory",
+    "access_type": "open",
+    "notes": "federal guides and tribal directories."
+  },
+  {
+    "name": "Carlisle Indian School Digital Resource Center",
+    "url": "https://carlisleindian.dickinson.edu",
+    "region": "Native American (U.S.)",
+    "level": "regional_local",
+    "category": "general",
+    "access_type": "open",
+    "notes": "student files & photos (1879–1918)."
+  },
+  {
+    "name": "Oklahoma Historical Society: Dawes Rolls",
+    "url": "https://www.okhistory.org/research/dawes",
+    "region": "Native American (U.S.)",
+    "level": "state_provincial",
+    "category": "vital_census",
+    "access_type": "open",
+    "notes": "Final Rolls index (1898–1914)."
+  },
+  {
+    "name": "Fort Worth",
+    "url": "https://www.archives.gov/fort-worth",
+    "region": "Native American (U.S.)",
+    "level": "regional_local",
+    "category": "general",
+    "access_type": "open",
+    "notes": "NARA Southwest Region: Five Civilized Tribes, Dawes, and Oklahoma BIA agency records."
+  },
+  {
+    "name": "ND",
+    "url": "https://www.history.nd.gov",
+    "region": "Native American (U.S.)",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "State Historical Societies"
+  },
+  {
+    "name": "SD",
+    "url": "https://history.sd.gov",
+    "region": "Native American (U.S.)",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "State Historical Societies"
+  },
+  {
+    "name": "MN",
+    "url": "https://www.mnhs.org",
+    "region": "Native American (U.S.)",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "State Historical Societies"
+  },
+  {
+    "name": "WI",
+    "url": "https://www.wisconsinhistory.org",
+    "region": "Native American (U.S.)",
+    "level": "state_provincial",
+    "category": "general",
+    "access_type": "open",
+    "notes": "State Historical Societies"
+  },
+  {
+    "name": "FamilySearch Digital Library",
+    "url": "https://www.familysearch.org/en/library/books/",
+    "region": "Global",
+    "level": "global",
+    "category": "books_journals",
+    "access_type": "free_account",
+    "notes": "500,000+ digitized family histories, county histories, and genealogy books."
+  },
+  {
+    "name": "Internet Archive",
+    "url": "https://archive.org",
+    "region": "Global",
+    "level": "global",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Digitized books, city directories, newspapers, and microfilms (use Search text contents)."
+  },
+  {
+    "name": "HathiTrust",
+    "url": "https://www.hathitrust.org",
+    "region": "Global",
+    "level": "global",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Academic digital library of historical books, gazetteers, and regimental rosters."
+  },
+  {
+    "name": "Google Books",
+    "url": "https://books.google.com",
+    "region": "Global",
+    "level": "global",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Full text searchable historical books, state rosters, and nineteenth century biographies."
+  },
+  {
+    "name": "Open Library",
+    "url": "https://openlibrary.org",
+    "region": "Global",
+    "level": "global",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Borrowable and open public domain genealogies and local history volumes."
+  },
+  {
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org",
+    "region": "Global",
+    "level": "global",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "Plain text public domain historical works, biographies, and regimental histories."
+  },
+  {
+    "name": "PERSI",
+    "url": "https://www.genealogycenter.info/persi/",
+    "region": "Global",
+    "level": "global",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "ACPL index of 3.2M+ genealogy journal citations."
+  },
+  {
+    "name": "NGS Free Resources",
+    "url": "https://www.ngsgenealogy.org/free-resources/",
+    "region": "Global",
+    "level": "global",
+    "category": "books_journals",
+    "access_type": "open",
+    "notes": "National Genealogical Society free guides, blank forms, and methodological aids."
+  },
+  {
+    "name": "NPS Civil War Soldiers & Sailors",
+    "url": "https://www.nps.gov/civilwar/soldiers-and-sailors-database.htm",
+    "region": "United States",
+    "level": "national",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Union and Confederate Civil War regimental histories, battle summaries, and soldier index."
+  },
+  {
+    "name": "VA Gravesite Locator",
+    "url": "https://gravelocator.cem.va.gov",
+    "region": "United States",
+    "level": "national",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Burial locations in U.S. national, state veterans, and Arlington cemeteries."
+  },
+  {
+    "name": "ABMC",
+    "url": "https://www.abmc.gov",
+    "region": "United States",
+    "level": "national",
+    "category": "military",
+    "access_type": "open",
+    "notes": "American Battle Monuments Commission overseas military cemeteries and WWI/WWII memorials."
+  },
+  {
+    "name": "NARA History Hub",
+    "url": "https://historyhub.history.gov",
+    "region": "United States",
+    "level": "national",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Public research Q&A community staffed by NARA archivists and military specialists."
+  },
+  {
+    "name": "DAR Ancestor Database",
+    "url": "https://services.dar.org/public/dar_research",
+    "region": "United States",
+    "level": "national",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Daughters of the American Revolution indexed patriots, service states, and lineages."
+  },
+  {
+    "name": "Commonwealth War Graves Commission",
+    "url": "https://www.cwgc.org",
+    "region": "Commonwealth",
+    "level": "global",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Canada & Commonwealth (incl. India, Ireland, Scotland)"
+  },
+  {
+    "name": "Canadian Virtual War Memorial",
+    "url": "https://www.veterans.gc.ca",
+    "region": "Canada",
+    "level": "national",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Canada & Commonwealth (incl. India, Ireland, Scotland)"
+  },
+  {
+    "name": "ICRC WWI POWs",
+    "url": "https://grandeguerre.icrc.org",
+    "region": "Global",
+    "level": "global",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Canada & Commonwealth (incl. India, Ireland, Scotland)"
+  },
+  {
+    "name": "Military Archives of Ireland",
+    "url": "https://www.militaryarchives.ie",
+    "region": "Ireland",
+    "level": "national",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Bureau of Military History (1913 to 1921), Military Service Pensions, and 1922 Army Census."
+  },
+  {
+    "name": "NARA Native American Military Guide",
+    "url": "https://www.archives.gov/research/native-americans/military",
+    "region": "Native American (U.S.)",
+    "level": "national",
+    "category": "military",
+    "access_type": "open",
+    "notes": "Guides to Indian Scouts, Indian Companies, and Code Talkers in federal military records."
+  }
+]

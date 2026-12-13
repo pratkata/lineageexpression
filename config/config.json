@@ -6,6 +6,7 @@
   "debug": false,
   "menuDefaultOpen": true,
   "showDead": true,
+  "privacyMode": true,
   "timeStep": "year",
   "hideOrphans": true,
   "nodeColumnMappings": {
