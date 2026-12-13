@@ -1,0 +1,38 @@
+{
+  "United States": [
+    "State or Territory",
+    "County (Parish in LA; Borough/Census Area in AK)",
+    "Township, Town, City, Ward; Public Land Survey (Sec-Twp-Rng) or Metes & Bounds",
+    "Church Parish / Congregation; Cemetery District"
+  ],
+  "Canada": [
+    "Province or Territory",
+    "County, District, or Census Division",
+    "Township, Parish (NB/QC), Municipality, Lot & Concession (ON), Sec-Twp-Rng (West)",
+    "Catholic Parish (Paroisse), Anglican/Presbyterian Parish, Registration District"
+  ],
+  "Ireland": [
+    "Province (Ulster, Munster, Leinster, Connacht)",
+    "County; Poor Law Union (PLU) / Superintendent Registrar's District (SRD)",
+    "Civil Parish, Barony, District Electoral Division (DED), Townland (smallest official land unit)",
+    "Catholic Parish, Church of Ireland Parish, Presbyterian Congregation"
+  ],
+  "Scotland": [
+    "Country / Historic County (Shire)",
+    "Registration District (post-1855), Sheriff Court District",
+    "Civil Parish, Burgh (Royal or Police), Island / Estate",
+    "Church of Scotland (Quoad Omnia / Quoad Sacra), Free Church, Catholic Parish"
+  ],
+  "India": [
+    "State / Union Territory (modern) or Presidency / Princely State (pre-1947)",
+    "District (Zila), Collectorate, or Cantonment",
+    "Tehsil / Taluk / Mandal, Municipality, Revenue Village (Mauza), Survey/Plot No.",
+    "Ecclesiastical Diocese/Parish (colonial), Temple/Mosque/Gurdwara, Gotra / Kula"
+  ],
+  "Native American (U.S.)": [
+    "Sovereign Tribal Nation / Confederacy; U.S. State/Territory",
+    "BIA Regional Office & BIA Agency",
+    "Reservation, Allotment District, Land Cession Area, Indian School / Hospital",
+    "Band, Clan, Township/Village, Tribal Enrollment Jurisdiction"
+  ]
+}

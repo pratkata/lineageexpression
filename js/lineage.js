@@ -15,6 +15,7 @@ function Lineage() {
   timeStart('init', config);
 
   let showDead = true;
+  let privacyMode = true;
 
   const MS_IN_A_DAY = 24 * 60 * 60 * 1000;
   const MS_IN_A_WEEK = 7 * MS_IN_A_DAY;
@@ -77,6 +78,7 @@ function Lineage() {
 
     currentTime = config.startDate;
     initShowDead(config.showDead);
+    initPrivacyMode(conf.privacyMode !== false);
     document.getElementById('search').value = conf.filter;
   }
 
@@ -88,6 +90,11 @@ function Lineage() {
   function initShowDead(value) {
     showDead = value;
     $('#showDead').prop('checked', showDead);
+  }
+
+  function initPrivacyMode(value) {
+    privacyMode = Boolean(value);
+    $('#privacyModeOn').prop('checked', privacyMode);
   }
 
   function go(response) {
@@ -209,12 +216,64 @@ function Lineage() {
       .style('display', 'none');
   }
 
+  function escapeHtml(value) {
+    return String(value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function isLivingWithoutConsent(node) {
+    if (!node || node.consent_recorded === true) {
+      return false;
+    }
+    if (node.is_living === true || node.life_status === 'living') {
+      return true;
+    }
+    if (node.is_living === false || node.life_status === 'deceased') {
+      return false;
+    }
+    if (!node.deletedAt) {
+      return true;
+    }
+    return new Date(node.deletedAt) > new Date();
+  }
+
   function highlightNode(d, m) {
     d3.selectAll('#memberDetails')
       .style('display', 'block')
-      .style('top', m[1] - 20)
-      .style('left', m[0] + 20);
-    d3.select('#name').html(`${d.description} ${d.category} <br><span class='birthYear'>${d.createdAt.substring(0, 10)}</span>`);
+      .style('top', `${m[1] - 20}px`)
+      .style('left', `${m[0] + 20}px`);
+    if (privacyMode && isLivingWithoutConsent(d)) {
+      d3.select('#name').html("Living Individual (Private)<br><span class='birthYear'>Living details hidden (Privacy Mode)</span>");
+      d3.select('#memberMeta').html('');
+      return;
+    }
+    const birthText = d.createdAt ? escapeHtml(String(d.createdAt).substring(0, 10)) : '';
+    d3.select('#name').html(`${escapeHtml(d.description || '')} ${escapeHtml(d.category || '')} <br><span class='birthYear'>${birthText}</span>`);
+    const badges = [];
+    if (d.certainty) {
+      badges.push(`<span class='member-badge'>Certainty: ${escapeHtml(d.certainty)}</span>`);
+    }
+    if (d.source_type) {
+      badges.push(`<span class='member-badge'>Source: ${escapeHtml(d.source_type)}</span>`);
+    }
+    if (d.is_ai_draft === true && d.human_verified !== true) {
+      badges.push("<span class='member-badge member-badge--ai-draft'>Unverified AI Draft</span>");
+    }
+    const lines = [];
+    if (Array.isArray(d.surname_variants) && d.surname_variants.length > 0) {
+      lines.push(`<div>Variants: ${d.surname_variants.map(escapeHtml).join(', ')}</div>`);
+    }
+    if (d.jurisdiction_profile && (d.jurisdiction_profile.place_as_recorded || d.jurisdiction_profile.modern)) {
+      const hist = d.jurisdiction_profile.place_as_recorded || '';
+      const mod = d.jurisdiction_profile.modern || '';
+      const placeText = hist && mod ? `${hist} -> ${mod}` : (hist || mod);
+      lines.push(`<div>Place: ${escapeHtml(placeText)}</div>`);
+    }
+    d3.select('#memberMeta').html(`${badges.join('')}${lines.join('')}`);
   }
 
   function loop() {
@@ -343,7 +402,7 @@ function Lineage() {
   function updateFilter() {
     if (filters !== $('#search').val()) {
       filters = $('#search').val();
-      go(originalData);
+      go(jQuery.extend(true, {}, originalData));
     }
   }
 
@@ -353,8 +412,10 @@ function Lineage() {
       Object.keys(nodeMappings).forEach((key) => {
         if (key !== nodeMappings[key]) { // Skip if they're the same
           const value = nodeMappings[key];
-          dataOb.nodes[index][key] = node[value];
-          delete dataOb.nodes[index][value];
+          if (Object.prototype.hasOwnProperty.call(node, value)) {
+            dataOb.nodes[index][key] = node[value];
+            delete dataOb.nodes[index][value];
+          }
         }
       });
     });
@@ -364,8 +425,10 @@ function Lineage() {
       Object.keys(linkMappings).forEach((key) => {
         if (key !== linkMappings[key]) { // Skip if they're the same
           const value = linkMappings[key];
-          dataOb.links[index][key] = link[value];
-          delete dataOb.links[index][value];
+          if (Object.prototype.hasOwnProperty.call(link, value)) {
+            dataOb.links[index][key] = link[value];
+            delete dataOb.links[index][value];
+          }
         }
       });
     });
@@ -409,14 +472,23 @@ function Lineage() {
     return node;
   }
 
+  function escapeRegExp(value) {
+    return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
   function inFilter(node, filterItems) {
     if (filterItems.length === 0) {
       return true;
     }
-    let regex = null;
+    const variants = Array.isArray(node.surname_variants) ? node.surname_variants : [];
+    const hiddenLiving = privacyMode && isLivingWithoutConsent(node);
+    const searchable = hiddenLiving
+      ? ['living individual private']
+      : [node.description, node.category, ...variants].filter((v) => v != null);
+
     for (let i = 0; i < filterItems.length; i += 1) {
-      regex = new RegExp(filterItems[i], 'ig');
-      if (node.description != null && node.description.match(regex)) {
+      const regex = new RegExp(escapeRegExp(filterItems[i]), 'ig');
+      if (searchable.some((text) => String(text).match(regex))) {
         return true;
       }
     }
@@ -647,6 +719,12 @@ function Lineage() {
     forceRefresh = true;
     reinit(originalData);
     loop();
+  };
+
+  lin.setPrivacyMode = function (value) {
+    initPrivacyMode(value);
+    forceRefresh = true;
+    go(jQuery.extend(true, {}, originalData));
   };
 
   lin.print = function () {

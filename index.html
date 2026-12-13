@@ -10,6 +10,7 @@
   <script src="js/jquery-1.11.0.min.js"></script>
   <script src="js/bootstrap.min.js"></script>
   <script src="js/lineage.js"></script>
+  <script src="js/researchTools.js"></script>
 
   <script>
         /* globals
@@ -69,6 +70,13 @@ function toggleMenu() {
             Show dead
         </label>
       </div>
+      <div class="checkbox">
+        <label class="options__label">
+          <input type="checkbox" class="checkbox-lg" id="privacyModeOn" checked
+            onclick="lineage.setPrivacyMode(this.checked);">
+            Privacy Mode
+        </label>
+      </div>
     </div>
     <div class="views">
       <button class="btn btn-default view__button"
@@ -82,6 +90,9 @@ function toggleMenu() {
       <button class="btn btn-default view__button"
         onClick="lineage.setMode('cluster');">
         Cluster
+      </button>
+      <button class="btn btn-default time__button" id="toggleResearchTools" type="button">
+        Research Tools
       </button>
     </div>
     <div class="time">
@@ -108,7 +119,9 @@ function toggleMenu() {
   <canvas height="1000" width="1000"></canvas>
   <div id="memberDetails">
     <div id="name"></div>
+    <div id="memberMeta" class="member-meta"></div>
   </div>
+  <aside id="researchToolsDrawer" class="research-drawer" aria-hidden="true"></aside>
 </body>
 </html>
 

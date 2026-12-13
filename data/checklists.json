@@ -1,0 +1,52 @@
+{
+  "GPS": [
+    "Reasonably exhaustive research across relevant records and repositories.",
+    "Complete and accurate source citations for every item of information.",
+    "Analysis and correlation of sources, information items, and evidence.",
+    "Resolution of conflicting evidence.",
+    "A sound, coherent, written conclusion explaining how the evidence proves the answer."
+  ],
+  "Home and archives": [
+    "Start with yourself, parents and grandparents. Check family papers, letters, photos and certificates before online trees.",
+    "Ask permission to record interviews or copy documents. Record contributor, intended use and limits.",
+    "Check repository hours, rules and holdings. Preserve order. Never force bindings or use clips or sticky notes.",
+    "Never mark originals. Report errors through official channels.",
+    "Scan both sides, preserve masters and label copies with names, dates and places.",
+    "Back up files and notes. Check that a copy opens."
+  ],
+  "Pre-Search Preparation": [
+    "Calculate military-age windows (approx. ages 16–50) for each conflict.",
+    "Log residence at time of service (county/town/ward, not birthplace).",
+    "Check civilian clues first: 1910/1930/1940 census veteran columns, 1890 Veterans Schedule, Find A Grave / VA Gravesite Locator, obituary mentions (GAR, UCV, American Legion, VFW)."
+  ],
+  "World War II (1941–1945)": [
+    "Search FamilySearch for 1942 Fourth Registration (\"Old Man's Draft\", born 1877–1897) or state draft indexes.",
+    "Search NARA AAD / FamilySearch for WWII Army Enlistment Records to capture the Army Serial Number (ASN).",
+    "Check VA Gravesite Locator, ABMC, and Find A Grave for branch, rank, and unit inscriptions.",
+    "Check the county recorder's office (post-1945 residence) for recorded DD-214/discharge papers, or submit SF-180 / eVetRecs."
+  ],
+  "World War I (1917–1918)": [
+    "Pull the WWI Draft Registration Card on FamilySearch (men born 1872–1900).",
+    "Search the VA Master Index (1917–1940) on FamilySearch.",
+    "Search state WWI service cards/rosters and Chronicling America local newspapers for unit assignments.",
+    "Check Army Transport Service Passenger Lists, ABMC, and VA Gravesite Locator."
+  ],
+  "Civil War (1861–1865)": [
+    "Search NPS Civil War Soldiers and Sailors System to isolate exact regiment, company, and side (Union vs. Confederate).",
+    "Check the 1890 Veterans Schedule (Union; surviving states KY–WY + DC).",
+    "Search FamilySearch for Union Pension Index Card (or Southern state Confederate pension index, filed by post-war residence state).",
+    "Search FamilySearch / Internet Archive / HathiTrust for state Adjutant General rosters and regimental histories.",
+    "Request un-digitized full Union pension packets from NARA (or view at NARA/library via Fold3/Ancestry)."
+  ],
+  "War of 1812 (1812–1815)": [
+    "Search FamilySearch War of 1812 Index to Service Records for militia/regular regiment.",
+    "Search FamilySearch and Fold3's free War of 1812 Pension Collection (RG 15).",
+    "Search BLM General Land Office (glorecords.blm.gov) for bounty-land warrants (Acts of 1812, 1850, 1855)."
+  ],
+  "Revolutionary War (1775–1783)": [
+    "Search FamilySearch / NARA Catalog for Pension & Bounty-Land Warrant files (M804 / M805).",
+    "Search FamilySearch Revolutionary War Rolls (M246) and Compiled Service Records (M881).",
+    "Cross-check DAR Ancestor Database for civil/patriotic service leads.",
+    "Search BLM GLO and state land grant indexes for bounty land."
+  ]
+}
